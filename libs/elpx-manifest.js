@@ -21,6 +21,7 @@ window.__ELPX_MANIFEST__={
     "html/tema-3---triangulos-rectangulos-el-teorema-de-pita.html",
     "html/tema-4---semejanza-homotecia-y-teorema-de-tales.html",
     "html/tema-5---semejanza-de-triangulos-trigonometria-la-.html",
+    "html/repaso-para-el-b-test.html",
     "html/tema-6---proporcionalidad-y-la-funcion-afin.html",
     "html/la-funcion-afin---ecuaciones-de-rectas.html",
     "html/tema-7---sistemas-de-ecuaciones.html",
